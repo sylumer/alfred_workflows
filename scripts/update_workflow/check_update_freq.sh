@@ -4,9 +4,10 @@
 LASTCHECK="$lastupdatecheck"
 CHECKFREQ=$UpdateCheckFrequency
 
-# Exit early if LASTCHECK is not set or empty
+# Never checked: check now, as an update may have been released since the workflow was installed.
+# (The check itself records today as the last check date.)
 if [[ -z "$LASTCHECK" ]]; then
-  echo -n "NOCHECK"
+  echo -n "CHECKNOW"
   exit 0
 fi
 
