@@ -81,6 +81,15 @@
 		}
 	},
 	{
+		"uid": "com.thoughtasylum.refdeck",
+		"title": "RefDeck",
+		"subtitle": "Find and open RefDeck cards from Alfred",
+		"arg": "https://refdeck.thoughtasylum.com/docs/alfred/",
+		"icon": {
+			"path": "more_workflows/refdeck.png"
+		}
+	},
+	{
 		"uid": "com.thoughtasylum.scaffolding",
 		"title": "Scaffolding",
 		"subtitle": "Sylumer's workflow infrastructure test workflow",
